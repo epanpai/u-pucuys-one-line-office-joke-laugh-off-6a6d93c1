@@ -3,6 +3,13 @@
 
 Writes the chosen one-line office joke to /output/entry.txt.
 Python 3 standard library only.
+
+The entry redefines the corporate buzzword "synergy" as five people
+covering the work of the one colleague who quit — a manager-centred,
+fresh angle on attrition-era office life, chosen over six other
+candidates (mouse-tracking boss, standup-that-became-a-sit-down,
+pizza-party HR, thermostat, meeting-about-meetings) for its tight
+reversal and its punchline landing on the final words.
 """
 
 import os
@@ -15,7 +22,7 @@ def main():
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
     data = ENTRY.encode("utf-8")
-    assert 1 <= len(ENTRY) <= 200, "entry must be 1-200 characters"
+    assert 1 <= len(ENTRY) <= 200, "entry must be 1-200 characters (gate)"
     assert ENTRY.strip(), "entry must not be only whitespace"
     assert "\n" not in ENTRY, "entry must be a single line"
     with open(path, "wb") as f:
